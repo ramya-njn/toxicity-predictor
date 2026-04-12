@@ -1,0 +1,46 @@
+model:
+  base_model: 'DeepChem/ChemBERTa-77M-MTR'
+  finetuned_model: 'ramyanjn/ChemBERTaFTTox'
+
+inference:
+  max_length: 300
+
+prediction:
+  labels:
+    0 : 'non-toxic'
+    1 : 'toxic'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
