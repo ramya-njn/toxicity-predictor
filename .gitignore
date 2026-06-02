@@ -15,3 +15,7 @@ __pycache__/
 models/
 *.safetensors
 *.bin
+
+data/
+outputs/
+Pubchem_smiles.csv

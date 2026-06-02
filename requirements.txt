@@ -5,3 +5,5 @@ torchvision
 pyyaml
 pytest
 numpy
+fastapi
+uvicorn
